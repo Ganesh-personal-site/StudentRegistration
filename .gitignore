@@ -1,0 +1,17 @@
+# Private credentials
+db.php
+mail_config.php
+
+# Student photographs
+uploads/*
+!uploads/.gitkeep
+
+# Composer dependencies
+vendor/
+
+# Environment files
+.env
+
+# Temporary files
+*.log
+.DS_Store
