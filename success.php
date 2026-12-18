@@ -1,4 +1,4 @@
-```php
+
 <?php
 require_once "db.php";
 
@@ -381,4 +381,3 @@ body {
 
 </body>
 </html>
-```
