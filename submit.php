@@ -1,4 +1,4 @@
-```php
+
 <?php
 require_once "db.php";
 require_once "mail_config.php";
@@ -256,4 +256,3 @@ try {
     );
 }
 ?>
-```
