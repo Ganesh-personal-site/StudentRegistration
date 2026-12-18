@@ -1,4 +1,4 @@
-```php
+
 <?php require_once "db.php"; ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -256,4 +256,3 @@
 
 </body>
 </html>
-```
